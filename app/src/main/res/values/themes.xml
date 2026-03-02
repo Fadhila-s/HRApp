@@ -1,0 +1,17 @@
+<resources>
+
+    <style name="Theme.HrApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Warna utama -->
+        <item name="colorPrimary">#4D72DD</item>
+        <item name="colorPrimaryVariant">#4D72DD</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">#FFFFFF</item>
+
+        <!-- Status & Nav Bar -->
+        <item name="android:statusBarColor">#4D72DD</item>
+        <item name="android:navigationBarColor">#4D72DD</item>
+    </style>
+
+</resources>

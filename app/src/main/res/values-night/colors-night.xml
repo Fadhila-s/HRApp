@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <color name="primaryBlue">#4D72DD</color>
+    <color name="text">#FFFFFF</color>
+    <color name="text_grey">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="bg_card">#424242</color>
+    <color name="bg_red">#FFD2D2</color>
+    <color name="bg_blue">#424242</color>
+</resources>
